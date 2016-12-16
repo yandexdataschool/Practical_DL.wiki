@@ -109,7 +109,7 @@ Tags:
  - For given average_mass, molecular_weight, alogp, xlogp generate molecule with nearly such properties
  - Bonus: also add molecular_formula as a condition
  - [SMILES](https://en.wikipedia.org/wiki/Simplified_molecular-input_line-entry_system) = molecule as a string 
- - data: <TBA>
+ - data: https://yadi.sk/d/sYZnG5hK33ktL4
  - get more data: https://gist.github.com/justheuristic/fc86974d2c4d8cb86bb537f4235b53ab
 
 ### 19. [ts] [generative] Name of the game
@@ -117,7 +117,7 @@ Tags:
  - CCN(CCOCC)S(=O)(=O)c1cc(sc1Br)CO __->__ 2-Bromo-N-(2-ethoxyethyl)-N-ethyl-5-(hydroxymethyl)-3-thiophenesulfonamide
  - Bonus: formula -> common_name
    - C_{11}H_{18}BrNO_{4}S_{2} __->__ 2-Bromo-N-(2-ethoxyethyl)-N-ethyl-5-(hydroxymethyl)-3-thiophenesulfonamide
- - data: <TBA>
+ - data: https://yadi.sk/d/sYZnG5hK33ktL4
  - get more data: https://gist.github.com/justheuristic/fc86974d2c4d8cb86bb537f4235b53ab
 
 ### 20. [sound] [gpu] Identify speakers by voice
