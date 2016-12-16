@@ -39,76 +39,97 @@ Ideally, one should be able to explain
 
 ##The list
 
-### [lite] [image] NotMnist Classification 
- - Classify letters in the [dataset](http://yaroslavvb.blogspot.ru/2011/09/notmnist-dataset.html)
-
-### [lite] [image] Recognize human emotion
- - https://www.kaggle.com/c/challenges-in-representation-learning-facial-expression-recognition-challenge
-
-### [lite] [text] Classify review sentiment
- - https://www.kaggle.com/c/sentiment-analysis-on-movie-reviews
-
-### [image] Classify leaves
- - https://www.kaggle.com/c/leaf-classification
- - Training NN from scratch is likely to fail
-
-### [image] [gpu] Classify fish species
- - https://www.kaggle.com/c/the-nature-conservancy-fisheries-monitoring
-
-### [image] [gpu] Classify satellite images
- - https://www.kaggle.com/c/dstl-satellite-imagery-feature-detection
-
-### [image] [gpu] Classify ocean life
- - https://www.kaggle.com/c/datasciencebowl
-
-### [image] Predict gender by handwriting
- - https://www.kaggle.com/c/icdar2013-gender-prediction-from-handwriting
-
-### [image] Predict restaurant score given photo
- - https://www.kaggle.com/c/yelp-restaurant-photo-classification/data
-
-### [image] [generative] NotMnist generation
- - Learn to generate new fonts like these ones in the [dataset](http://yaroslavvb.blogspot.ru/2011/09/notmnist-dataset.html)
-
-### [experimental] [ts]  Train financial model or prove it cannot be trained efficiently
- - https://www.kaggle.com/c/two-sigma-financial-modeling
-
-### [text] Classify salary given job description
- - https://www.kaggle.com/c/job-salary-prediction
-
-### [text] Score question answers
- - https://www.kaggle.com/c/transfer-learning-on-stack-exchange-tags
-
-### [text] Classify lame questions on stackoverflow
- - https://www.kaggle.com/c/predict-closed-questions-on-stack-overflow 
-
-### [text] Predict question tags on stackoverflow
- - predict tag fields for 100 most popular tags
- - loss: binary accuracy (separately for each tag)
- - Use dataset from https://www.kaggle.com/c/predict-closed-questions-on-stack-overflow 
- - both train and test will do
-
-### [experimental] [text] Classify the s**t outa wikipedia
- - https://www.kaggle.com/c/lshtc
-
-### [experimental] [ts] Classify malware
- - https://www.kaggle.com/c/malware-classification/
-
-
-
-### [ts] [generative] Generate molecules for given properties
- - [SMILES](https://en.wikipedia.org/wiki/Simplified_molecular-input_line-entry_system) = molecule as a string 
- - data: https://cactus.nci.nih.gov/download/nci/NCI-Open_09-03.sdf.gz
- - origin: https://cactus.nci.nih.gov/download/nci/ (2003 dataset)
-### [ts] Predict chemical properties of molecules
- - 
-
 Tags:
 - [image] computer vision
 - [text] natural language processing
+- [sound] speech processing
 - [ts] time series processing
 - [generative] involves generating something
 - [experimental] is likely to cause complications (you need to either solve it or show that straightforward approach fails)
 - [gpu] near-required to have some GPU (not that it isn't useful everywhere)
 
 
+
+### 1. [lite] [image] NotMnist Classification 
+ - Classify letters in the [dataset](http://yaroslavvb.blogspot.ru/2011/09/notmnist-dataset.html)
+
+### 2. [lite] [image] Recognize human emotion
+ - https://www.kaggle.com/c/challenges-in-representation-learning-facial-expression-recognition-challenge
+
+### 3. [lite] [text] Classify review sentiment
+ - https://www.kaggle.com/c/sentiment-analysis-on-movie-reviews
+
+### 4. [image] Classify leaves
+ - https://www.kaggle.com/c/leaf-classification
+ - Training NN from scratch is likely to fail
+
+### 5. [image] [gpu] Classify fish species
+ - https://www.kaggle.com/c/the-nature-conservancy-fisheries-monitoring
+
+### 6. [image] [gpu] Classify satellite images
+ - https://www.kaggle.com/c/dstl-satellite-imagery-feature-detection
+
+### 7. [image] [gpu] Classify ocean life
+ - https://www.kaggle.com/c/datasciencebowl
+
+### 8. [image] Predict gender by handwriting
+ - https://www.kaggle.com/c/icdar2013-gender-prediction-from-handwriting
+
+### 9. [image] Predict restaurant score given photo
+ - https://www.kaggle.com/c/yelp-restaurant-photo-classification/data
+
+### 10. [image] [generative] NotMnist generation
+ - Learn to generate new fonts like these ones in the [dataset](http://yaroslavvb.blogspot.ru/2011/09/notmnist-dataset.html)
+
+### 11. [experimental] [ts]  Train financial model or prove it cannot be trained efficiently
+ - https://www.kaggle.com/c/two-sigma-financial-modeling
+
+### 12. [text] Classify salary given job description
+ - https://www.kaggle.com/c/job-salary-prediction
+
+### 13. [text] Score question answers
+ - https://www.kaggle.com/c/transfer-learning-on-stack-exchange-tags
+
+### 14. [text] Classify lame questions on stackoverflow
+ - https://www.kaggle.com/c/predict-closed-questions-on-stack-overflow 
+
+### 15. [text] Predict question tags on stackoverflow
+ - predict tag fields for 100 most popular tags
+ - loss: binary accuracy (separately for each tag)
+ - Use dataset from https://www.kaggle.com/c/predict-closed-questions-on-stack-overflow 
+ - both train and test will do
+
+### 16. [experimental] [text] Classify the s**t outa wikipedia
+ - https://www.kaggle.com/c/lshtc
+
+### 17. [experimental] [ts] Classify malware
+ - https://www.kaggle.com/c/malware-classification/
+
+### 18. [ts] [generative] Generate molecules for given properties
+ - For given average_mass, molecular_weight, alogp, xlogp generate molecule with nearly such properties
+ - Bonus: also add molecular_formula as a condition
+ - [SMILES](https://en.wikipedia.org/wiki/Simplified_molecular-input_line-entry_system) = molecule as a string 
+ - data: <TBA>
+ - get more data: https://gist.github.com/justheuristic/fc86974d2c4d8cb86bb537f4235b53ab
+
+### 19. [ts] [generative] Name of the game
+ - Given [SMILES](https://en.wikipedia.org/wiki/Simplified_molecular-input_line-entry_system) = molecule as a string, generate molecule name (common_name)
+ - CCN(CCOCC)S(=O)(=O)c1cc(sc1Br)CO __->__ 2-Bromo-N-(2-ethoxyethyl)-N-ethyl-5-(hydroxymethyl)-3-thiophenesulfonamide
+ - Bonus: formula -> common_name
+   - C_{11}H_{18}BrNO_{4}S_{2} __->__ 2-Bromo-N-(2-ethoxyethyl)-N-ethyl-5-(hydroxymethyl)-3-thiophenesulfonamide
+ - data: <TBA>
+ - get more data: https://gist.github.com/justheuristic/fc86974d2c4d8cb86bb537f4235b53ab
+
+### 20. [sound] [gpu] Identify speakers by voice
+ - Identify speaker given pronunciation of a short phrase word
+ - data: http://www.repository.voxforge1.org/downloads/SpeechCorpus/Trunk/
+  - e.g. http://www.repository.voxforge1.org/downloads/SpeechCorpus/Trunk/Audio/Main/8kHz_16bit/
+ - for starters, make sure your NN is able to distinguish between 2 people (overfit dataset)
+ - It's probably a good idea to do metric learning and NOT classification on zillions of classes
+
+### 21. [sound] Identify language by voice
+ - A [small dataset](https://www.internationalphoneticassociation.org/content/ipa-handbook-downloads) of audiobooks 
+ - Task - classify language given small (3-5s, you may adjust) extract.
+ - Data augmentation OR external data usage may be cruicial
+   - e.g. parse a lot of audiobooks
+ - For starters, learn to distinguish between any 2 languages
