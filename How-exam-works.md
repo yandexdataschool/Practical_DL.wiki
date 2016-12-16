@@ -133,3 +133,12 @@ Tags:
  - Data augmentation OR external data usage may be cruicial
    - e.g. parse a lot of audiobooks
  - For starters, learn to distinguish between any 2 languages
+
+### N-1. Homework as an exam task
+ - Alternatively, you can pick any homework from the list
+ - HW2, HW3, HW4, HW6, HW7, HW8, HW9, HW11, HW12
+ - complete it the regular way. 
+  - The implementation points will be awarded the same way you would otherwise get for the homework
+   - which is luckily the same amount as for technical part of the project
+   - lateness penalty not applied
+ - You are expected to explain what exactly you were doing in the homework and answer basic questions on the implementation
