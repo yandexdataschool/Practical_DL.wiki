@@ -1,12 +1,12 @@
 # Homeworks
-This course uses [Anytask](http://anytask.org/course/227) — a platform for submitting homeworks. Below are the invite codes onto it.
+This course uses [Anytask](https://anytask.org/course/394) — a platform for submitting homeworks. Below are the invite codes onto it.
 
 | Group| Invite code |
 | --- | ----- |
-| HSE:                    | 7pp6jP3 |
+| HSE:                    | boWa17A |
 
 
-First thing you need to do is to register there. Just follow the [link above](http://anytask.org/course/227) and enter the appropriate code.
+First thing you need to do is to register there. Just follow the [link above](https://anytask.org/course/394) and enter the appropriate code.
 
 
 # Default deadlines
