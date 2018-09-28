@@ -31,7 +31,7 @@ Homework can't yield negative amount of points, even if submitted 2 years past d
 
 __Homeworks that got imperfect grade can (and should) be re-submitted with no additional lateness penalty.__
 
-If you think that you have a special circumstances (like your grandmother's wedding) that prevented you from completing an assignment in time, ping course staff. We can cancel penalty for you.
+If you think that you have a special circumstances (e.g. you got hospitalized) that prevented you from completing an assignment in time, ping course staff. We can cancel penalty for you.
 
 ## Frameworks
 One can use any languages/frameworks beyond the recommended one at his own risk.
@@ -40,7 +40,11 @@ Yes, we know that <your_language/framework_name> is infinitely superior in all a
 
 ## Final grade
 
-__Final grade__ is a sum of points, divided by 10 and rounded down. You cannot have a mark above 10. 
+__Final grade__ is a sum of points, divided by 10 and rounded to the nearest integer. You cannot have a mark above 10. 
+The exact formula for rounding is
+``` grade = min(10, max(0, round(float(points) / 10.0))) ```
+
+If you wanna get really technical, this formula was obtained under python3.5.2 on ubuntu x64 with Core i7-3687U CPU and no one trying to hack it :)
 
 
 ## Recommended trajectory
