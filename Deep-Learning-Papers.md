@@ -1,6 +1,6 @@
 This is a list of deep learning papers distilled by YSDA students @ Yandex Research seminar and anyone else who wishes to contribute. Each paper is described with a simple digest highlighting what this paper actually does.
 
-## Table Of Contents (press to fast-forward to digest)
+## Table Of Contents
 * [Deep Reinforcement Learning That Matters](#template-deep-reinforcement-learning-that-matters-arxiv-codena)
 
 
