@@ -1,10 +1,11 @@
-Header:
+This is a list of deep learning papers distilled by YSDA students @ Yandex Research seminar and anyone else who wishes to contribute. Each paper is described with a simple digest highlighting what this paper actually does.
 
-This is gonna be a list of deep learning papers distilled by YSDA students @ Yandex Research seminar. Each paper is described with a simple digest describing what this paper actually does.
+## Table Of Contents (press to fast-forward to digest)
+* [Deep Reinforcement Learning That Matters](#template-deep-reinforcement-learning-that-matters-arxiv-codena)
 
-## Table Of Contents 
-* Deep Reinforcement Learning That Matters
 
+
+## Papers
 
 ### (Template) Deep Reinforcement Learning that Matters [[arxiv]](https://arxiv.org/abs/1709.06560) [code(n/a)]
 _Peter Henderson et al., digest by Template Author Name, YYYY/MM/DD_
