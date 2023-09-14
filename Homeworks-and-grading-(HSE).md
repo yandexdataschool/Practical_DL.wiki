@@ -6,7 +6,7 @@ This course uses [Anytask](https://anytask.org/course/1046) — a platform for u
 | HSE:                    | mWkF8te |
 
 
-First thing you need to do is to register there. Just follow the [link above](https://anytask.org/course/394) and enter the appropriate code.
+First thing you need to do is to register there. Just follow the link above and enter the appropriate code.
 
 
 # Default deadlines
