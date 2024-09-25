@@ -1,9 +1,9 @@
 # Homeworks
-This course uses [Anytask](https://anytask.org/course/1046) — a platform for uploading your solutions to course assignments. You can find the course page @ anytask at https://anytask.org/course/1046 , please use the invite codes in the table below:
+This course uses [Anytask](https://anytask.org/course/1130) — a platform for uploading your solutions to course assignments. You can find the course page @ anytask at https://anytask.org/course/1130 , please use the invite codes in the table below:
 
 | Group| Invite code |
 | --- | ----- |
-| HSE:                    | mWkF8te |
+| HSE:                    | 8MSsslM |
 
 
 First thing you need to do is to register there. Just follow the link above and enter the appropriate code.
