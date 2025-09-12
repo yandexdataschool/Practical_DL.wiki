@@ -1,9 +1,9 @@
 # Homeworks
-This course uses [Anytask](https://anytask.org/course/1130) — a platform for uploading your solutions to course assignments. You can find the course page @ anytask at https://anytask.org/course/1130 , please use the invite codes in the table below:
+This course uses [Anytask](https://anytask.org/course/1205) — a platform for uploading your solutions to course assignments. You can find the course page @ anytask at https://anytask.org/course/1205 , please use the invite codes in the table below:
 
 | Group| Invite code |
 | --- | ----- |
-| HSE:                    | 8MSsslM |
+| HSE: | PvNkg9T |
 
 
 First thing you need to do is to register there. Just follow the link above and enter the appropriate code.
@@ -49,16 +49,6 @@ If you wanna get really technical, this formula was obtained under python3.5.2 o
 
 ## Recommended trajectory
 
-There will be ~11 assignments worth 10 points (more if you go beyond basic part) and also an optional course project for ~40 points.
+There will be 11-14 assignments worth 10 points (more if you go beyond basic part). The "~14" part is due to us offering possible (but not guaranteed) 1-2 extra assignments depending on the chosen elective classes in the latter half of the course. **Note that you do not have to pass every assignment to get the grade you want!** Additionally (and very much optionally), if you are planning to research or build something cool related to deep learning, contact course staff via telegram to see if we can award points for that.
 
-It's ultimately your decision, but there are a few "recommended" course trajectories you may want to consider.
-
-### Hacker's way 
- 1. Get through homeworks 1,2,4 (0 is optional) and 1-2 other of your choosing.
- 2. Suggest or pick a projects you really want to dive into.
- 3. get 40-50 points from homeworks, 30+ from project for an A.
-
-### Scholar's way
- 1. Get through homeworks 1,2,3,4 (0 is optional).
- 2. Pick 4+ other homeworks from the list
- 3. get A.
+It's ultimately your decision, but we recommend that you pass all early homeworks (1-6), which would give you more freedom in the latter half of the course.
